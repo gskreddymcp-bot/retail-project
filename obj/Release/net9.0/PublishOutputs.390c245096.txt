@@ -1,0 +1,7 @@
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/RetailStore
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/appsettings.Development.json
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/appsettings.json
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/RetailStore.dll
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/RetailStore.deps.json
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/RetailStore.runtimeconfig.json
+/Users/rajesh.reddy2/Desktop/project/RetailStore/bin/Release/net9.0/publish/RetailStore.pdb

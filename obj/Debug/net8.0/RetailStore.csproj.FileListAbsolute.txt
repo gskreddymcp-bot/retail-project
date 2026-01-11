@@ -1,0 +1,7 @@
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.AssemblyInfoInputs.cache
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.AssemblyInfo.cs
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.csproj.CoreCompileInputs.cache
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.MvcApplicationPartsAssemblyInfo.cache
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.RazorAssemblyInfo.cache
+/Users/rajesh.reddy2/Desktop/project/RetailStore/obj/Debug/net8.0/RetailStore.RazorAssemblyInfo.cs
